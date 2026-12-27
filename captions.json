@@ -1,0 +1,17 @@
+{
+  "krishna": {"names": ["krishna", "krsna"], "text": "Hare Krishna 🙏🦚 May Lord Krishna fill your heart and home with devotion.", "tags": "#harekrishna #krishna"},
+  "radha": {"names": ["radha", "radhe", "radharani", "radha krishna"], "text": "Radhe Radhe 🙏🌸 May Srimati Radharani bless us all with loving devotion.", "tags": "#radheradhe #radhakrishna"},
+  "jagannath": {"names": ["jagannath"], "text": "Jai Jagannath 🙏🛕 May Lord Jagannath bless everyone.", "tags": "#jaijagannath #jagannath"},
+  "gauranga": {"names": ["gauranga", "chaitanya", "nitai", "gaura nitai"], "text": "Jai Shri Gauranga 🙏🌺 Let us chant the holy names together.", "tags": "#gauranga #gauranitai"},
+  "prabhupada": {"names": ["prabhupada"], "text": "Jai Shri Prabhupada 🙏📿 With gratitude to Srila Prabhupada.", "tags": "#srilaprabhupada #prabhupada"},
+  "acharya": {"names": ["acharya", "disappearance", "appearance"], "text": "Hare Krishna 🙏 Our respectful obeisances to the great acharyas of our tradition.", "tags": "#vaishnava #acharya"},
+  "ekadashi": {"names": ["ekadashi", "ekadasi"], "text": "Hare Krishna 🙏 Wishing you a devotional Ekadashi. Let us remember Lord Krishna and chant with devotion.", "tags": "#ekadashi #harekrishna"},
+  "gita": {"names": ["gita", "geeta", "bhagavad gita"], "text": "Hare Krishna 🙏📖 Let us read, learn and live the Bhagavad Gita.", "tags": "#bhagavadgita #gita"},
+  "satsang": {"names": ["satsang", "class"], "text": "Hare Krishna 🙏 You and your family are invited to join our satsang.", "tags": "#satsang #harekrishna"},
+  "kirtan": {"names": ["kirtan", "bhajan"], "text": "Hare Krishna Hare Krishna, Krishna Krishna Hare Hare\nHare Rama Hare Rama, Rama Rama Hare Hare 🙏🎶", "tags": "#kirtan #hareramaharekrishna"},
+  "darshan": {"names": ["darshan"], "text": "Hare Krishna 🙏✨ Today's darshan. May the Lord's blessings be with you.", "tags": "#darshan #harekrishna"},
+  "prasadam": {"names": ["prasadam", "prasad"], "text": "Hare Krishna 🙏🍛 Prasadam, the mercy of the Lord.", "tags": "#prasadam #harekrishna"},
+  "festival": {"names": ["festival", "janmashtami", "ratha yatra", "radhashtami"], "text": "Hare Krishna 🙏🪔 You and your family are warmly invited to celebrate with us.", "tags": "#festival #harekrishna"},
+  "youth": {"names": ["youth", "school", "vedic school"], "text": "Hare Krishna 🙏 Learning, friendship and values with our youth and Vedic school programs.", "tags": "#youth #vedicschool"},
+  "post": {"names": ["post"], "text": "Hare Krishna 🙏", "tags": "#harekrishna"}
+}
